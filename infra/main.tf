@@ -27,7 +27,7 @@ resource "aws_eks_cluster" "eks_cluster" {
   }
 
   access_config {
-    authentication_mode = "API_AND_CONFIG_MAP"
+    authentication_mode                         = "API_AND_CONFIG_MAP"
     bootstrap_cluster_creator_admin_permissions = true
   }
 
@@ -48,9 +48,9 @@ resource "aws_eks_node_group" "node_group" {
     min_size     = 1
   }
 
-  instance_types = ["t3.small"] 
-  
-  capacity_type  = "ON_DEMAND" 
+  instance_types = ["t3.small"]
+
+  capacity_type = "ON_DEMAND"
 
   update_config {
     max_unavailable = 1
