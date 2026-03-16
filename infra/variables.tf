@@ -1,7 +1,7 @@
 variable "cluster_name" {
   description = "Nome do Cluster EKS"
   type        = string
-  default     = "soat-k8s-cluster"
+  default     = "oficina-techchallenge"
 }
 
 variable "aws_region" {
